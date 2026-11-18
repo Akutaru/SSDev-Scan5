@@ -1,4 +1,4 @@
-FROM python:3.13-trixie
+FROM python:3.10-trixie
 
 RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - && \
     apt-get update && \
